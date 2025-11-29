@@ -1,0 +1,59 @@
+{
+  "person_id": "\u0001TestCorp Inc",
+  "generated_at": "2025-11-29T04:30:30.901441",
+  "total_findings": 50,
+  "risk_summary": {
+    "critical": 2,
+    "high": 6,
+    "moderate": 38,
+    "low": 4
+  },
+  "top_keywords": {
+    "\u0001TestCorp Inc fraud": 5,
+    "\u0001TestCorp Inc scam": 5,
+    "\u0001TestCorp Inc criminal": 5,
+    "\u0001TestCorp Inc controversy": 5,
+    "\u0001TestCorp Inc breach": 5,
+    "\u0001TestCorp Inc hack": 5,
+    "\u0001TestCorp Inc stolen": 5,
+    "\u0001TestCorp Inc leaked data": 5,
+    "\u0001TestCorp Inc lawsuit": 5,
+    "\u0001TestCorp Inc scandal": 5
+  },
+  "sources": {
+    "direct": 50
+  },
+  "critical_findings": [
+    {
+      "person_id": "\u0001TestCorp Inc",
+      "misinfo_keyword": "\u0001TestCorp Inc fraud",
+      "source": "direct",
+      "url": "http://zx2uhf5ufkbp3wb7.onion/thread/6802",
+      "title": "\u0001TestCorp Inc fraud - Raidforums Discussion",
+      "author": "user_799",
+      "post_date": "2025-11-01T04:28:19.983240",
+      "content_snippet": "Warning: \u0001TestCorp Inc fraud mentioned in security breach notification",
+      "screenshot_path": null,
+      "risk_score": 0.885,
+      "evidence_type": "text_only"
+    },
+    {
+      "person_id": "\u0001TestCorp Inc",
+      "misinfo_keyword": "\u0001TestCorp Inc scam",
+      "source": "direct",
+      "url": "http://2yfjineekaml47wx.onion/thread/7029",
+      "title": "\u0001TestCorp Inc scam - Breached.To Discussion",
+      "author": "user_802",
+      "post_date": "2025-11-01T04:28:15.549698",
+      "content_snippet": "\u0001TestCorp Inc scam referenced in cybercrime forum thread",
+      "screenshot_path": null,
+      "risk_score": 0.759,
+      "evidence_type": "text_only"
+    }
+  ],
+  "recommendations": [
+    "URGENT: 2 critical findings require immediate attention",
+    "Consider legal consultation for defamation or misinformation claims",
+    "Dark web exposure detected (20 findings) - consider cybersecurity assessment"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "person_id": "\u0001TestCorp Inc",
+  "generated_at": "2025-11-29T04:30:31.882531",
+  "total_findings": 90,
+  "risk_summary": {
+    "critical": 3,
+    "high": 6,
+    "moderate": 61,
+    "low": 20
+  },
+  "top_keywords": {
+    "\u0001TestCorp Inc criminal": 9,
+    "\u0001TestCorp Inc scandal": 9,
+    "\u0001TestCorp Inc controversy": 9,
+    "\u0001TestCorp Inc scam": 9,
+    "\u0001TestCorp Inc fraud": 9,
+    "\u0001TestCorp Inc leaked data": 9,
+    "\u0001TestCorp Inc breach": 9,
+    "\u0001TestCorp Inc hack": 9,
+    "\u0001TestCorp Inc stolen": 9,
+    "\u0001TestCorp Inc lawsuit": 9
+  },
+  "sources": {
+    "agent": 90
+  },
+  "critical_findings": [
+    {
+      "person_id": "\u0001TestCorp Inc",
+      "misinfo_keyword": "\u0001TestCorp Inc criminal",
+      "source": "agent",
+      "url": "http://nixlu6re4hax2sgd.onion/thread/5252",
+      "title": "\u0001TestCorp Inc criminal - Hidden Wiki Discussion",
+      "author": "user_991",
+      "post_date": "2025-11-01T04:29:58.184792",
+      "content_snippet": "Warning: \u0001TestCorp Inc criminal mentioned in security breach notification",
+      "screenshot_path": null,
+      "risk_score": 0.848,
+      "evidence_type": "text_only"
+    },
+    {
+      "person_id": "\u0001TestCorp Inc",
+      "misinfo_keyword": "\u0001TestCorp Inc scandal",
+      "source": "agent",
+      "url": "http://yz3d6oq6jxdxcjzd.onion/thread/2830",
+      "title": "\u0001TestCorp Inc scandal - Hidden Wiki Discussion",
+      "author": "user_393",
+      "post_date": "2025-11-01T04:30:07.742818",
+      "content_snippet": "Warning: \u0001TestCorp Inc scandal mentioned in security breach notification",
+      "screenshot_path": null,
+      "risk_score": 0.81,
+      "evidence_type": "text_only"
+    },
+    {
+      "person_id": "\u0001TestCorp Inc",
+      "misinfo_keyword": "\u0001TestCorp Inc controversy",
+      "source": "agent",
+      "url": "http://gg62vd6mimch5p6x.onion/thread/7475",
+      "title": "\u0001TestCorp Inc controversy - Darknetlive Discussion",
+      "author": "user_862",
+      "post_date": "2025-11-01T04:30:13.136455",
+      "content_snippet": "Warning: \u0001TestCorp Inc controversy mentioned in security breach notification",
+      "screenshot_path": null,
+      "risk_score": 0.81,
+      "evidence_type": "text_only"
+    }
+  ],
+  "recommendations": [
+    "URGENT: 3 critical findings require immediate attention",
+    "Consider legal consultation for defamation or misinformation claims",
+    "Dark web exposure detected (20 findings) - consider cybersecurity assessment",
+    "High volume of mentions detected - consider reputation management service"
+  ]
+}

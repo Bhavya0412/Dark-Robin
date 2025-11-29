@@ -1,0 +1,33 @@
+# Core dependencies
+requests>=2.31.0
+python-dateutil>=2.8.2
+
+# ==============================================================================
+# AGENTIC AI - REQUIRED for maximum AI agent functionality
+# ==============================================================================
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langchain-community>=0.0.13
+openai>=1.0.0
+
+# Real Search APIs - Get real web data
+google-search-results>=2.4.2  # SerpAPI for Google search
+
+# Browser Automation - For JavaScript sites
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+playwright>=1.40.0  # Alternative to Selenium
+
+# Web Scraping
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Social Media APIs
+tweepy>=4.14.0  # Twitter API (optional)
+
+# Tor/Dark Web Support
+requests[socks]>=2.31.0
+PySocks>=1.7.1
+
+# Development/Testing
+pytest>=7.4.0

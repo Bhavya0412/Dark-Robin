@@ -1,0 +1,72 @@
+[
+  {
+    "keyword": "\u0001TestCorp Inc scam",
+    "confidence": 0.7,
+    "priority": 1,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} scam"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc fraud",
+    "confidence": 0.7,
+    "priority": 1,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} fraud"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc leaked data",
+    "confidence": 0.7,
+    "priority": 1,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} leaked data"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc breach",
+    "confidence": 0.7,
+    "priority": 2,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} breach"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc criminal",
+    "confidence": 0.7,
+    "priority": 2,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} criminal"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc lawsuit",
+    "confidence": 0.7,
+    "priority": 2,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} lawsuit"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc scandal",
+    "confidence": 0.7,
+    "priority": 3,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} scandal"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc controversy",
+    "confidence": 0.7,
+    "priority": 3,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} controversy"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc hack",
+    "confidence": 0.7,
+    "priority": 3,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} hack"
+  },
+  {
+    "keyword": "\u0001TestCorp Inc stolen",
+    "confidence": 0.7,
+    "priority": 4,
+    "source_type": "SYNTHETIC",
+    "original_label": "{person} stolen"
+  }
+]
